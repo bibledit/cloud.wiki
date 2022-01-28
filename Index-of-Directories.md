@@ -27,6 +27,13 @@ The logic to display whole pages is basically an implementation of the [template
 ### _bb_
 
 ### _bibles_
+This directory is empty by default. It would contain USFM split into Bibledit's unique file system database directory structure.
+
+Bibledit's unique file system database directory structure is:
+* a USFM file split by chapter named `100000001`,
+* inside a directory that's recognized as a chapter named by the chapter's number,
+* inside a directory that's recognized as a Bible book named by the Bible book's index number,
+* inside a directory that's recognized as the whole Bible named by the Bible's chosen name.
 
 ### _book_
 
