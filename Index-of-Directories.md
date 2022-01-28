@@ -4,7 +4,7 @@ Or, you can write `https://github.com/bibledit/cloud/wiki/Index-of-Directories#[
 
 This page contains relevant basic explanations for each directory and its contents of the source tree.
 
-Because Bibledit is basically a web application with a built-in browser engine, so around a third of the directories here contains:
+Because Bibledit is basically a web application with a built-in browser engine, around a third of the directories here contains:
 * a markup, `index.html`
 * a server side display logic, `index.cpp`
 * a client side display logic, `index.js` (a sixth of the directories)
