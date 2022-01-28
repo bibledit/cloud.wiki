@@ -1,6 +1,6 @@
 You can navigate this page by searching the directory name in your browser.
 
-Or, you can write `https://github.com/bibledit/cloud/wiki/Index-of-Directories/#[DIRECTORY_NAME]` in your browser's URL bar.
+Or, you can write `https://github.com/bibledit/cloud/wiki/Index-of-Directories#[DIRECTORY_NAME]` in your browser's URL bar.
 
 This page contains relevant basic explanations for each directory and its contents of the source tree.
 
