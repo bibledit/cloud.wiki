@@ -1,3 +1,5 @@
+(This wiki is still a work in progress.)
+
 Welcome to the Bibledit Cloud wiki!
 
 The main purpose of this wiki, as of now, is to help you easier navigate the source tree by giving enough technical explanations. It is not meant to be an exhaustive explanation of Bibledit's internal processes.
