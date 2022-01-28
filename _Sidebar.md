@@ -1,6 +1,5 @@
 **Main Pages**
 
-***
 
 _[Home](https://github.com/bibledit/cloud/wiki/Home)_
 
