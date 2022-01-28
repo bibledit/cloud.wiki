@@ -21,7 +21,7 @@ As Bibledit is a multi-user application and are aimed for translation teams, so 
 ### _assets_
 This directory contains parts of pages and the logic to display pages. The parts of pages contained here are the page's header, footer, and a couple functionalities. The logic to display pages contained here are both for parts of pages (`assets/header.cpp`) and whole pages (`assets/view.cpp`). The logic includes error handling.
 
-The logic to display whole pages is basically an interface for the [template engine](https://github.com/bibledit/cloud/wiki/Index-of-Directories#flate) (`flate/flate.cpp`).
+The logic to display whole pages is basically an implementation of the [template engine](https://github.com/bibledit/cloud/wiki/Index-of-Directories#flate) (`flate/flate.cpp`).
 
 
 ### _bb_
@@ -91,6 +91,28 @@ The logic to display whole pages is basically an interface for the [template eng
 ### _filter_
 
 ### _flate_
+This directory only contains internal logic. The internal logic contained here is for generating HTML templates.
+
+The Flate template engine recognizes three types of markup unique to Bibledit: zones, variables, and string localization calls (to `locale/translate.cpp`.
+
+**Zones**
+Syntax example in an `index.html` file:
+```html
+<!-- #BEGINZONE display_topbar -->
+
+<div id="topbar" class="menu-advanced">
+
+<!-- .. more code .. -->
+
+</div>
+
+<!-- #ENDZONE display_topbar -->
+```
+
+Corresponding configuration in an `index.cpp`:
+```cpp
+
+```
 
 ### _fonts_
 
