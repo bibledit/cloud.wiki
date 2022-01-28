@@ -8,8 +8,8 @@ With more words, Bibledit is a web application with C++ as the backend and built
 
 These are the main pages for this wiki:
 
-1. [Pre-runtime Logic - Configuration](https://github.com/bibledit/cloud/wiki/configuration)
-2. [Pre-runtime Logic - Compilation](https://github.com/bibledit/cloud/wiki/compilation)
-3. [Runtime Logic - Server Communication](https://github.com/bibledit/cloud/wiki/server-communication)
-4. [Runtime Logic - Page Generation](https://github.com/bibledit/cloud/wiki/page-generation)
-5. [Directories Index](https://github.com/bibledit/cloud/wiki/directories-index)
+1. [Pre-runtime Logic - Configuration](https://github.com/bibledit/cloud/wiki/Configuration)
+2. [Pre-runtime Logic - Compilation](https://github.com/bibledit/cloud/wiki/Compilation)
+3. [Runtime Logic - Server Communication](https://github.com/bibledit/cloud/wiki/Server-Communication)
+4. [Runtime Logic - Page Generation](https://github.com/bibledit/cloud/wiki/Page-Generation)
+5. [Index of Directories](https://github.com/bibledit/cloud/wiki/Index-of-Directories)
