@@ -13,234 +13,241 @@ Because Bibledit is basically a web application with a built-in browser engine, 
 The rest are internal logic.
 
 ***
-### access
+### _access_
+This directory only contains internal logic. The internal logic contained here is for managing access level of users.
 
-### assets
+As Bibledit is a multi-user application and are aimed for translation teams, so access level management are required as there are different roles in Bible translation teams.
 
-### bb
+### _assets_
+This directory contains parts of pages and the logic to display pages. The parts of pages contained here are the page's header, footer, and a couple functionalities. The logic to display pages contained here are both for parts of pages (`assets/header.cpp`) and whole pages (`assets/view.cpp`). The logic includes error handling.
 
-### bibles
+The logic to display whole pages is basically an interface for the [template engine](https://github.com/bibledit/cloud/wiki/Index-of-Directories#flate) (`flate/flate.cpp`).
 
-### book
 
-### bootstrap
+### _bb_
 
-### changes
+### _bibles_
 
-### checks
+### _book_
 
-### checksum
+### _bootstrap_
 
-### classes
+### _changes_
 
-### client
+### _checks_
 
-### collaboration
+### _checksum_
 
-### compare
+### _classes_
 
-### config
+### _client_
 
-### confirm
+### _collaboration_
 
-### consistency
+### _compare_
 
-### consultations
+### _config_
 
-### css
+### _confirm_
 
-### database
+### _consistency_
 
-### databases
+### _consultations_
 
-### demo
+### _css_
 
-### developer
+### _database_
 
-### dialog
+### _databases_
 
-### dtl
+### _demo_
 
-### dyncss
+### _developer_
 
-### edit
+### _dialog_
 
-### editone2
+### _dtl_
 
-### editor
+### _dyncss_
 
-### editusfm
+### _edit_
 
-### email
+### _editone2_
 
-### esword
+### _editor_
 
-### executable
+### _editusfm_
 
-### export
+### _email_
 
-### exports
+### _esword_
 
-### filter
+### _executable_
 
-### flate
+### _export_
 
-### fonts
+### _exports_
 
-### git
+### _filter_
 
-### help
+### _flate_
 
-### html
+### _fonts_
 
-### i18n
+### _git_
 
-### images
+### _help_
 
-### index
+### _html_
 
-### ipc
+### _i18n_
 
-### jobs
+### _images_
 
-### journal
+### _index_
 
-### jquery
+### _ipc_
 
-### jsonxx
+### _jobs_
 
-### ldap
+### _journal_
 
-### lexicon
+### _jquery_
 
-### library
+### _jsonxx_
 
-### livetest
+### _ldap_
 
-### locale
+### _lexicon_
 
-### logbook
+### _library_
 
-### man
+### _livetest_
 
-### manage
+### _locale_
 
-### mapping
+### _logbook_
 
-### mbedtls
+### _man_
 
-### mbedtls.old
+### _manage_
 
-### menu
+### _mapping_
 
-### microtar
+### _mbedtls_
 
-### mimetic098
+### _mbedtls.old_
 
-### miniz
+### _menu_
 
-### navigation
+### _microtar_
 
-### nicedit
+### _mimetic098_
 
-### nmt
+### _miniz_
 
-### notes
+### _navigation_
 
-### notifit
+### _nicedit_
 
-### obfuscate
+### _nmt_
 
-### odf
+### _notes_
 
-### olb
+### _notifit_
 
-### paratext
+### _obfuscate_
 
-### parsewebdata
+### _odf_
 
-### personalize
+### _olb_
 
-### pix
+### _paratext_
 
-### pkgdata
+### _parsewebdata_
 
-### processes
+### _personalize_
 
-### public
+### _pix_
 
-### pugixml
+### _pkgdata_
 
-### quill
+### _processes_
 
-### rangy13
+### _public_
 
-### read
+### _pugixml_
 
-### redirect
+### _quill_
 
-### related
+### _rangy13_
 
-### resource
+### _read_
 
-### revisions
+### _redirect_
 
-### rss
+### _related_
 
-### search
+### _resource_
 
-### sendreceive
+### _revisions_
 
-### session
+### _rss_
 
-### setup
+### _search_
 
-### slip
+### _sendreceive_
 
-### sources
+### _session_
 
-### sprint
+### _setup_
 
-### sqlite
+### _slip_
 
-### statistics
+### _sources_
 
-### stb
+### _sprint_
 
-### styles
+### _sqlite_
 
-### sword
+### _statistics_
 
-### sync
+### _stb_
 
-### system
+### _styles_
 
-### tags
+### _sword_
 
-### tasks
+### _sync_
 
-### tbsx
+### _system_
 
-### text
+### _tags_
 
-### timer
+### _tasks_
 
-### tmp
+### _tbsx_
 
-### trash
+### _text_
 
-### unittests
+### _timer_
 
-### user
+### _tmp_
 
-### utf8
+### _trash_
 
-### utf8proc
+### _unittests_
 
-### versification
+### _user_
 
-### webbb
+### _utf8_
 
-### webserver
+### _utf8proc_
 
-### workspace
+### _versification_
+
+### _webbb_
+
+### _webserver_
+
+### _workspace_
