@@ -1,4 +1,4 @@
-**Quick navigation:**
+**Main pages:**
 * [Home](https://github.com/bibledit/cloud/wiki/Home)
 * [Pre-runtime Logic - Configuration](https://github.com/bibledit/cloud/wiki/Configuration)
 * [Pre-runtime Logic - Compilation](https://github.com/bibledit/cloud/wiki/Compilation)
